@@ -1,0 +1,23 @@
+/* Write your CSS here */
+/* Write your CSS here */
+.appointments-list {
+  list-style-type: none;
+  padding: 0;
+}
+
+.appointment-item {
+  border: 1px solid #ccc;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+.appointment-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.active-filter {
+  background-color: #8b5cf6;
+  color: white;
+}
